@@ -43,8 +43,10 @@ wss.on("connection", ws => {
         checkStartGame();
       } else {
         // Relay messages only if both players are connected
+        console.log(data)
         const target = ws === player1 ? player2 : player1;
         if (target && target.readyState === WebSocket.OPEN) {
+          console.log("Sended")
           target.send(msg.toString());
         }
       }
