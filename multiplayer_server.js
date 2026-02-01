@@ -63,5 +63,5 @@ wss.on("connection", ws => {
   });
 });
 
-console.log("WS server running);
+console.log("WS server running");
 
